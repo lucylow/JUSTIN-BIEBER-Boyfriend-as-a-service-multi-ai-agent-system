@@ -1,9 +1,7 @@
 # JUSTIN-BIEBER-Boyfriend-as-a-service-multi-ai-agent-system
-JUSTIN BIEBER Boyfriend as a service : multi ai agent system
-
-
-# HEARTLINE NLP LAB
 ## A Synthetic Corpus Engineering and Conversational Intelligence Platform
+
+JUSTIN BIEBER Boyfriend as a service : multi ai agent system
 
 > **The conversation intelligence behind a more thoughtful fictional AI companion.**
 
