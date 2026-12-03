@@ -11,6 +11,8 @@ JUSTIN BIEBER Boyfriend as a service : multi ai agent system
 ![TypeScript](https://img.shields.io/badge/TypeScript-frontend-3178C6)
 ![License](https://img.shields.io/badge/license-configure%20before%20release-lightgrey)
 
+![](https://github.com/lucylow/JUSTIN-BIEBER-Boyfriend-as-a-service-multi-ai-agent-system/blob/main/Heartline%20NLP%20Lab%20Architecture.png?raw=true)
+
 ---
 
 # Table of Contents
